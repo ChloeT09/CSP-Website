@@ -20,3 +20,17 @@ h1{
 	word-spacing: 5px;
 	text-shadow: 2px 2px 5px #878C8F;
 }
+
+
+main {
+  text-align: center;
+  padding: 2rem;
+}
+main img {
+  display: block;
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  margin: 1rem auto 0; 
+}
+
