@@ -1,7 +1,7 @@
 @charset "utf-8";
 
 body {
-	background-color:#D0C7AB;
+	background-color:#D2D0BA;
 }
 
 img {
@@ -9,13 +9,14 @@ img {
 }
 img:hover {
 	border: dotted 5px #212020;
-	border: dotted 5px #212020;
 	width: 400px;
 	border-radius: 70%;
+	img-shadow: 2px 2px 5px #878C8F;
 }
 h1{
+	font-size: 120px;
 	color: #212020;
 	letter-spacing: 3px;
 	word-spacing: 5px;
-	text-shadow: 2px 2px 5px #D0C7AB;
+	text-shadow: 2px 2px 5px #878C8F;
 }
